@@ -1,0 +1,234 @@
+[18-Jan-2023 19:33:20 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:33:20 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:33:20 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:33:20 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:03:20 Asia/Kolkata] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:37:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:37:14 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:16 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:16 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:37:16 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:16 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:37:16 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:33 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:33 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:37:33 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:33 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:37:34 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:40 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:40 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:37:40 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:37:40 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:37:40 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:38:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:14 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:38:14 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:17 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:17 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:38:17 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:17 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:38:17 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:29 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:29 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:38:29 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:29 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:38:29 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:50 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:50 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:38:50 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:50 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:38:50 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:56 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:56 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[18-Jan-2023 19:38:56 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[18-Jan-2023 19:38:56 UTC] PHP Deprecated:  Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 927
+[19-Jan-2023 01:38:56 Asia/Dhaka] PHP Fatal error:  Uncaught ErrorException: Method ReflectionParameter::getClass() is deprecated in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php:853
+Stack trace:
+#0 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(853): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(8192, 'Method Reflecti...', '/home/hishabnik...', 853)
+#1 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(816): Illuminate\Container\Container->resolveDependencies(Array)
+#2 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build('App\\Exceptions\\...')
+#3 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(265): Illuminate\Container\Container->resolve('App\\Exceptions\\...', Array, false)
+#4 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(785): Illuminate\Container\Container->Illuminate\Container\{closure}(Object(Illuminate\Foundation\Application), Array)
+#5 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(667): Illuminate\Container\Container->build(Object(Closure))
+#6 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php(615): Illuminate\Container\Container->resolve('Illuminate\\Cont...', Array)
+#7 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(767): Illuminate\Container\Container->make('Illuminate\\Cont...', Array)
+#8 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(170): Illuminate\Foundation\Application->make('Illuminate\\Cont...')
+#9 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(123): Illuminate\Foundation\Bootstrap\HandleExceptions->getExceptionHandler()
+#10 /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(100): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#11 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#12 {main}
+  thrown in /home/hishabnikash/public_html/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 853
+[24-Jan-2023 10:02:27 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 11:16:27 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 11:16:28 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 12:53:07 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 12:53:08 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 13:43:08 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 13:43:10 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 13:50:28 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 21:40:55 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[24-Jan-2023 21:56:41 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[25-Jan-2023 01:48:38 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[25-Jan-2023 06:20:33 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[25-Jan-2023 22:24:34 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[25-Jan-2023 22:24:36 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 01:04:36 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:48:26 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:48:33 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:48:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:48:54 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:49:04 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:50:26 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:06 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:09 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:11 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:14 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:16 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:19 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:23 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:34 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:51:36 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:52:02 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:52:15 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:52:25 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
+[26-Jan-2023 11:52:36 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.7". You are running 7.2.34. in /home/hishabnikash/public_html/vendor/composer/platform_check.php on line 24
